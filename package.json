@@ -19,6 +19,7 @@
   "homepage": "https://github.com/nishantharcot/Swiggy-Landing-Page-Clone#readme",
   "dependencies": {
     "@typescript-eslint/parser": "^2.24.0",
+    "node-fetch": "^3.3.2",
     "nodemon": "^2.0.2",
     "typescript": "^3.8.3"
   },
